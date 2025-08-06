@@ -1,0 +1,30 @@
+{
+  "GLOBAL": {
+    "SYNC_TABLE": "REQUEST_DETAILS_SYNC",
+    "TARGET_TABLE": "REQUEST_DETAILS_TBL",
+    "split": true,
+    "version": false,
+    "sync_partition": true,
+    "conn_params": {
+      "dbname": "postgres",
+      "user": "a4mbbclogacc",
+      "password": "password",
+      "host": "localhost",
+      "port": "62015"
+    }
+  },
+  "NAR": {
+    "SYNC_TABLE": "TEST_REQUEST_DETAILS_SYNC",
+    "TARGET_TABLE": "TEST_REQUEST_DETAILS_TBL",
+    "split": false,
+    "version": false,
+    "sync_partition": false,
+    "conn_params": {
+      "dbname": "postgres",
+      "user": "postgres",
+      "password": "postgres",
+      "host": "localhost",
+      "port": "6432"
+    }
+  }
+}

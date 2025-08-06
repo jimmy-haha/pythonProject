@@ -1,0 +1,8 @@
+Invocation of service http://mbbc-85805-mgmt-val:8080/management/rolesrights/operationlist/v1/VW/DE/vehicles/WVWZZZCD9TW400009/users/2kob8iH7ydchxAIZ4Lqd6GVzZpQ/channelClient/app?
+scope=ALL failed: Extraction of payload failed: jakarta.xml.bind.UnmarshalException -
+with linked exception: [com.sun.istack.SAXParseException2; lineNumber: 4; columnNumber: 9; unexpected element (uri:"http://www.vw.com/mbb/serviceManagement", local:"licenseRequired").
+Expected elements are <{http://www.vw.com/mbb/rolesAndRights}operation>,<{}licenseRequired>,
+<{http://www.vw.com/mbb/rolesAndRights}serviceState>,<{}serviceEol>,<{}serviceId>,<{}cumulatedLicense>,
+<{http://www.vw.com/mbb/rolesAndRights}rolesAndRightsRequired>]:
+
+InternalServerError: Invocation of service http://mbbc-85805-mgmt-val:8080/management/rolesrights/operationlist/v1/VW/DE/vehicles/WVWZZZCD9TW400009/users/2kob8iH7ydchxAIZ4Lqd6GVzZpQ/channelClient/app?scope=ALL failed: Extraction of payload failed: jakarta.xml.bind.UnmarshalException - with linked exception: [com.sun.istack.SAXParseException2; lineNumber: 4; columnNumber: 9; unexpected element (uri:"http://www.vw.com/mbb/serviceManagement", local:"licenseRequired"). Expected elements are <{http://www.vw.com/mbb/rolesAndRights}operation>,<{}licenseRequired>,<{http://www.vw.com/mbb/rolesAndRights}serviceState>,<{}serviceEol>,<{}serviceId>,<{}cumulatedLicense>,<{http://www.vw.com/mbb/rolesAndRights}rolesAndRightsRequired>]

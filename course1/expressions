@@ -1,0 +1,2 @@
+# So it comes down to the fact that modules help us clean up our own files.
+# Beforehand this did work, but now we'll get an error saying shuffle is not defined name error.

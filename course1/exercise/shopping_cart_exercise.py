@@ -1,0 +1,7 @@
+print("welcome to our store !!!")
+print("*" * 20)
+item = input("what do you want to buy? ")
+price = float(input("the price is: "))
+quantity = int(input(f"how many {item}s do you want to buy? "))
+print(f'you added {quantity} {item}(s) to your shopping cart')
+print(f'subtotal is ${quantity * price}')

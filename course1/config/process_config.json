@@ -1,0 +1,7 @@
+[
+    {
+        "max_count_one_query":20000,
+        "max_count_one_thread": 1000,
+        "max_threads":20
+    }
+]
