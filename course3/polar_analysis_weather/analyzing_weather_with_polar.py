@@ -12,6 +12,10 @@ print(mean_humidity)
 df = df.with_columns(
     [pl.col("temperature").fill_null(mean_temperature), pl.col("humidity").fill_null(mean_humidity)])
 
+# 只用pandas实现
+# df['temperature'] = df['temperature'].fill_null(mean_temperature)
+# df["humidity"] = df["humidity"].fill_null(mean_humidity)
+
 # 添加一个温差列
 df = df.with_columns((pl.col("temperature") - mean_temperature).alias("tem_diff"))
 

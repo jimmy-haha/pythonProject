@@ -17,3 +17,5 @@ print(datetime.now().strftime("%Y%m%d%H%M%S"))
 print(datetime.strptime("2025-07-29 10:24:40", "%Y-%m-%d %H:%M:%S"))
 
 print("capitalize".capitalize())
+
+print("hello".join("123"))

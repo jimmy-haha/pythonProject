@@ -13,4 +13,10 @@ def print_hi(name):
 if __name__ == '__main__':
     print_hi('PyCharm')
 
+    if(True):
+        print("进来了")
+        b=10
+    print(f'if里面的b的值是{b}')
+
+
 # See PyCharm help at https://www.jetbrains.com/help/pycharm/
